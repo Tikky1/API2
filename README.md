@@ -11,7 +11,7 @@ Basit bir görev yönetim API'si. Kullanıcı kaydı olabilir, JWT ile giriş ya
 
 1. Repoyu klonla:
    ```bash
-   git clone https://github.com/Tikky1/API
+   git clone https://github.com/Tikky1/API2
    cd <proje-klasoru>/api
    ```
 
