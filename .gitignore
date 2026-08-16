@@ -1,0 +1,7 @@
+venv1/
+__pycache__/ 
+*.db
+.env
+.pytest_cache/
+.idea/
+app.db

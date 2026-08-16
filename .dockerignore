@@ -1,0 +1,14 @@
+venv1/
+env/
+.git/
+.idea/
+__pycache__/
+*pyc
+.pytest_cache/
+.mypy_cache/
+.env
+app.db
+test/
+deneme.py
+test.html
+rm

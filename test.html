@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+	<body>
+		<div id="sonuc">loading...</div>
+		
+		
+		
+		<script>
+		fetch("http://localhost:8000/tasks/",{headers:{"Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlZmUiLCJleHAiOjE3ODY3Mzg2NDN9.VvNxwaz2VibvF1ofDuk_kuPQLbNkDBHyI0Hgy6g3uwc" }})
+		.then(cevap => cevap.json())
+		.then(veri => {
+			document.getElementById("sonuc").textContent=JSON.stringify(veri, null, 2);
+		})
+		.catch(hata => {
+			console.error(hata);
+			document.getElementById("sonuc").textContent = "Hata: " + hata;
+		});
+		</script>
+	</body>
+</html>
